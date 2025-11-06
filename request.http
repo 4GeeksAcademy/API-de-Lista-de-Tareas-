@@ -1,0 +1,20 @@
+### Metodo para obtener la lista de tareas
+GET http://127.0.0.1:5000/todos
+Content-Type: application/json
+
+###
+
+#  Mretodo para agregar una nueva tarea
+POST http://127.0.0.1:5000/todos
+Content-Type: application/json
+
+{
+  "done": false,
+  "label": "no tengo novia :<"
+}
+
+###
+
+# Metodo para eliminación de tarea realizada por medio del ID
+DELETE http://127.0.0.1:5000/todos/0
+Content-Type: application/json
